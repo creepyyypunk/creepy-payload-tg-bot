@@ -1,0 +1,20 @@
+{
+  "name": "work-time-tracker-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for tracking work time and breaks",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": ["telegram", "bot", "time-tracker"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.15.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
